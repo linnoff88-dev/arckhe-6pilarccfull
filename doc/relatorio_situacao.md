@@ -1,8 +1,8 @@
 # Relatorio de Situacao - 6 Pilares do Claude Code (Edicao Completa 2026)
 
 **Projeto:** 6pilarccfull
-**Repositorio:** https://github.com/linnoff88-dev/6pilarccfull (a configurar)
-**GitHub Pages:** https://linnoff88-dev.github.io/ (a ativar)
+**Repositorio:** https://github.com/linnoff88-dev/arckhe-6pilarccfull (a configurar)
+**GitHub Pages:** https://linnoff88-dev.github.io/arckhe-6pilarccfull/ (a ativar)
 **Data:** 2026-03-07
 **Gerado por:** ClaudeClaw
 

@@ -1,7 +1,7 @@
 # TODO - 6 Pilares do Claude Code (Full Edition 2026)
 
 **Repo:** git@github.com:linnoff88-dev/6pilarccfull.git
-**Pages:** https://linnoff88-dev.github.io/
+**Pages:** https://linnoff88-dev.github.io/arckhe-6pilarccfull/
 **Skill:** formato-curso (usar SEMPRE ao criar paginas HTML)
 **Ultima atualizacao:** 2026-03-08
 
